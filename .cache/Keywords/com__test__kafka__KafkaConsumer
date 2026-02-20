@@ -1,0 +1,43 @@
+{
+  "keywordFileContentHash": "E7473F43095D1195973FD7C8CCCE3560",
+  "keywordClasses": [
+    {
+      "name": "com.test.kafka.KafkaConsumerHelper",
+      "keywordMethods": [
+        {
+          "name": "readMessage",
+          "parameters": [
+            {
+              "name": "bootstrapServer",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "topicName",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}
